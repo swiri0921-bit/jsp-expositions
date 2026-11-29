@@ -10,8 +10,9 @@ Two expository articles written for the **Exposition** category of the Justin Su
 
 ## Version
 
-- Version: v1.0
-- Publication date: 2026-11-29 (the date of the GitHub release tagged `v1.0` is the fixed public record)
+- v1.0 — 2026-11-29: first public release (GitHub release tagged `v1.0`).
+- v1.1 — 2026-11-30: same text; mathematics now typeset properly in the PDFs (GitHub release tagged `v1.1`).
+- The date of each GitHub release is the fixed public record.
 
 ## Author
 
